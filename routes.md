@@ -25,6 +25,8 @@
 ## Frontend Routes
 + `/login`
 + `/signup`
-+ `/businesses'
-+ `/businesses/:businessId`
++ `/search`
 + `/businesses/new`
++ `/businesses/:businessId`
++ `/businesses/:businessId/edit`
++ `/reviews/:reviewId`
