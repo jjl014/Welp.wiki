@@ -25,8 +25,9 @@
 ## Frontend Routes
 + `/login`
 + `/signup`
-+ `/search`
-+ `/businesses/new`
-+ `/businesses/:businessId`
-+ `/businesses/:businessId/edit`
-+ `/reviews/:reviewId`
++ `/` - homepage 
++ `/businesses` - search page
++ `/businesses/new` - create a business
++ `/businesses/:businessId` - business show page
++ `/businesses/:businessId/edit` - edit a business
++ `/reviews/:reviewId` - write/edit a review
