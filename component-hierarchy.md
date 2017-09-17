@@ -41,7 +41,7 @@
   * State: `business`
 
 ## Reviews
-* `ReviewIndexContainer` + ReviewIndex`
+* `ReviewIndexContainer` + `ReviewIndex`
   * State: `users`, `reviews`
   * Components:
     * `ReviewIndexItem`
