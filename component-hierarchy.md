@@ -16,7 +16,10 @@
 **Note:** All other components are rendered in MainPage
 
 ## Home
-* 
+* `HomeContainer` + `Home`
+  * Route: `/#/`
+  * Components:
+    * `Search`
 
 ## Businesses
 * `BusinessIndexContainer` + `BusinessIndex`
@@ -30,10 +33,12 @@
    * Route: `/#/businesses/:businessId`
    * State: `business[:id]`
    * Components:
-     * 
+     * `ReviewIndexContainer`
 
 
 * `BusinessFormContainer` + `BusinessForm`
+  * Route: `/#/businesses/new`
+  * State: `business`
 
 ## Reviews
 * `ReviewIndexContainer` + ReviewIndex`
@@ -41,6 +46,10 @@
   * Components:
     * `ReviewIndexItem`
       State: `user`, `review`
+
+* `ReviewFormContainer` + `ReviewForm`
+  * Route: `/reviews/new`
+  * State: `user[:id]`, `review`, `business[:id]`
 
 ## Search
 * `SearchFormContainer` + `SearchForm`
