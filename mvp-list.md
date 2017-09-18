@@ -5,7 +5,7 @@ Welp, a Yelp clone, is an application that connects users with great local busin
 ## 2. A production README
 ## 3. Hosting on Heroku
 ## 4. Business Page
-+ Users can create, view, and edit(if their the owner) businesses
++ Users can create, view, and edit(if they are the owner) businesses
 + Adequate styling
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
