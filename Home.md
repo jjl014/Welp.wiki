@@ -2,7 +2,7 @@ Welcome to the Welp wiki!
 
 # Welp Proposal
 
-[Welp Heroku](https://welp-i-guess.herokuapp.com/#/) (Link doesn't work yet)
+[Welp Heroku](https://welp-i-guess.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
