@@ -24,7 +24,7 @@
 | `phone` | string | |
 | `url` | string | |
 | `lat` | float | |
-| `lon` | float | |
+| `lng` | float | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 + `owner_id` references `users`
